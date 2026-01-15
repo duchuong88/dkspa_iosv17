@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "619769978060",
+    "firebase_url": "https://dk-spa-default-rtdb.firebaseio.com",
+    "project_id": "dk-spa",
+    "storage_bucket": "dk-spa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619769978060:android:20b34fced67ddc460f3669",
+        "android_client_info": {
+          "package_name": "dkspa.ezs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARgLFCHiAXBKmUSQ52nR9bqiaORtT3Y5Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
